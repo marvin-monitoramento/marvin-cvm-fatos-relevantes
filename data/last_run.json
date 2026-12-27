@@ -1,7 +1,10 @@
 {
-  "executado_em": "2026-12-26T17:54:12",
-  "eventos_novos": 0,
-  "eventos_janela_total": 2,
+  "executado_em": "2026-12-27T18:19:18",
+  "eventos_novos": 6,
+  "eventos_janela_total": 7,
   "lookback_days": 10,
-  "empresas_com_evento_novo": []
+  "empresas_com_evento_novo": [
+    "COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO",
+    "GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL"
+  ]
 }
